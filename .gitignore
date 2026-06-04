@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# Thumbnails
+._*
+
+# Editor / IDE (optional local only)
+*.swp
+*~
+.idea/
+.vscode/
+
+# Temp files
+*.tmp
+*.temp
+~$*
+
+# Do NOT ignore: doc, docx, pdf, xls, xlsx, zip (business source files)
